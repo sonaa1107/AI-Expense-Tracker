@@ -22,7 +22,7 @@ const runMigration = async () => {
     try {
         if (shouldReset) {
             console.log('Dropping existing tables...');
-            await pool.query(DROP_ALL);
+            await pool.query(drop_all);
         }
 
         console.log(`Reading schema from ${schemaPath}`);
